@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-14 08:29",
+  "generato_il": "2026-12-14 09:01",
   "avvisi": [],
   "mesi": {
     "2025-06": {
@@ -956,8 +956,8 @@
       "revenue": 36541.59,
       "ordini": 355,
       "aov": 102.93,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 280,
+      "clienti_attivi": 355,
       "canali": [
         {
           "canale": "Google Organic",
@@ -1098,8 +1098,8 @@
       "revenue": 42561.01,
       "ordini": 393,
       "aov": 108.3,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 306,
+      "clienti_attivi": 394,
       "canali": [
         {
           "canale": "Meta Ads",
@@ -1244,8 +1244,8 @@
       "revenue": 24444.96,
       "ordini": 257,
       "aov": 95.12,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 188,
+      "clienti_attivi": 257,
       "canali": [
         {
           "canale": "Google Organic",
@@ -1377,8 +1377,8 @@
       "revenue": 24673.97,
       "ordini": 245,
       "aov": 100.71,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 158,
+      "clienti_attivi": 246,
       "canali": [
         {
           "canale": "Google Organic",
@@ -1515,8 +1515,8 @@
       "revenue": 21742.08,
       "ordini": 230,
       "aov": 94.53,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 133,
+      "clienti_attivi": 232,
       "canali": [
         {
           "canale": "Diretto",
@@ -1658,8 +1658,8 @@
       "revenue": 21016.77,
       "ordini": 216,
       "aov": 97.3,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 132,
+      "clienti_attivi": 218,
       "canali": [
         {
           "canale": "Diretto",
@@ -1801,8 +1801,8 @@
       "revenue": 126722.09,
       "ordini": 1283,
       "aov": 98.77,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 983,
+      "clienti_attivi": 1286,
       "canali": [
         {
           "canale": "Diretto",
@@ -1962,8 +1962,8 @@
       "revenue": 55882.73,
       "ordini": 515,
       "aov": 108.51,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 383,
+      "clienti_attivi": 515,
       "canali": [
         {
           "canale": "Diretto",
@@ -2118,8 +2118,8 @@
       "revenue": 51914.8,
       "ordini": 496,
       "aov": 104.67,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 380,
+      "clienti_attivi": 497,
       "canali": [
         {
           "canale": "Diretto",
@@ -2274,8 +2274,8 @@
       "revenue": 34143.64,
       "ordini": 332,
       "aov": 102.84,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 239,
+      "clienti_attivi": 333,
       "canali": [
         {
           "canale": "Diretto",
@@ -2421,8 +2421,8 @@
       "revenue": 118763.73,
       "ordini": 1254,
       "aov": 94.71,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 820,
+      "clienti_attivi": 1263,
       "canali": [
         {
           "canale": "Diretto",
@@ -2573,8 +2573,8 @@
       "revenue": 21941.84,
       "ordini": 187,
       "aov": 117.34,
-      "nuovi_clienti": 0,
-      "clienti_attivi": 0,
+      "nuovi_clienti": 128,
+      "clienti_attivi": 189,
       "canali": [
         {
           "canale": "Google Ads",
