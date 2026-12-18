@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-14 09:01",
+  "generato_il": "2026-12-18 15:11",
   "avvisi": [],
   "mesi": {
     "2025-06": {
@@ -956,8 +956,8 @@
       "revenue": 36541.59,
       "ordini": 355,
       "aov": 102.93,
-      "nuovi_clienti": 280,
-      "clienti_attivi": 355,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Google Organic",
@@ -1098,8 +1098,8 @@
       "revenue": 42561.01,
       "ordini": 393,
       "aov": 108.3,
-      "nuovi_clienti": 306,
-      "clienti_attivi": 394,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Meta Ads",
@@ -1244,8 +1244,8 @@
       "revenue": 24444.96,
       "ordini": 257,
       "aov": 95.12,
-      "nuovi_clienti": 188,
-      "clienti_attivi": 257,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Google Organic",
@@ -1377,8 +1377,8 @@
       "revenue": 24673.97,
       "ordini": 245,
       "aov": 100.71,
-      "nuovi_clienti": 158,
-      "clienti_attivi": 246,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Google Organic",
@@ -1515,8 +1515,8 @@
       "revenue": 21742.08,
       "ordini": 230,
       "aov": 94.53,
-      "nuovi_clienti": 133,
-      "clienti_attivi": 232,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Diretto",
@@ -1658,8 +1658,8 @@
       "revenue": 21016.77,
       "ordini": 216,
       "aov": 97.3,
-      "nuovi_clienti": 132,
-      "clienti_attivi": 218,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Diretto",
@@ -1801,8 +1801,8 @@
       "revenue": 126722.09,
       "ordini": 1283,
       "aov": 98.77,
-      "nuovi_clienti": 983,
-      "clienti_attivi": 1286,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Diretto",
@@ -1962,8 +1962,8 @@
       "revenue": 55882.73,
       "ordini": 515,
       "aov": 108.51,
-      "nuovi_clienti": 383,
-      "clienti_attivi": 515,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Diretto",
@@ -2118,8 +2118,8 @@
       "revenue": 51914.8,
       "ordini": 496,
       "aov": 104.67,
-      "nuovi_clienti": 380,
-      "clienti_attivi": 497,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Diretto",
@@ -2274,8 +2274,8 @@
       "revenue": 34143.64,
       "ordini": 332,
       "aov": 102.84,
-      "nuovi_clienti": 239,
-      "clienti_attivi": 333,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Diretto",
@@ -2409,11 +2409,11 @@
         "cpa": 25.65
       },
       "google_ads": {
-        "spesa": 3085.44,
-        "click": 4281,
-        "conversioni": 111.49,
-        "roas": 3.76,
-        "cpa": 27.67
+        "spesa": 2962.97,
+        "click": 4100,
+        "conversioni": 102.48,
+        "roas": 3.59,
+        "cpa": 28.91
       },
       "funnel": null
     },
@@ -2421,8 +2421,8 @@
       "revenue": 118763.73,
       "ordini": 1254,
       "aov": 94.71,
-      "nuovi_clienti": 820,
-      "clienti_attivi": 1263,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Diretto",
@@ -2561,50 +2561,55 @@
         "cpa": 8.66
       },
       "google_ads": {
-        "spesa": 5119.91,
-        "click": 14437,
-        "conversioni": 786.28,
-        "roas": 14.95,
-        "cpa": 6.51
+        "spesa": 2451.12,
+        "click": 6949,
+        "conversioni": 372.68,
+        "roas": 14.74,
+        "cpa": 6.58
       },
       "funnel": null
     },
     "2026-12": {
-      "revenue": 21941.84,
-      "ordini": 187,
-      "aov": 117.34,
-      "nuovi_clienti": 128,
-      "clienti_attivi": 189,
+      "revenue": 30875.2,
+      "ordini": 260,
+      "aov": 118.75,
+      "nuovi_clienti": 0,
+      "clienti_attivi": 0,
       "canali": [
         {
           "canale": "Google Ads",
-          "revenue": 6720.08,
-          "ordini": 62
+          "revenue": 10033.58,
+          "ordini": 90
         },
         {
           "canale": "Diretto",
-          "revenue": 5717.0,
-          "ordini": 48
-        },
-        {
-          "canale": "Meta Ads",
-          "revenue": 3915.37,
-          "ordini": 35
+          "revenue": 8412.63,
+          "ordini": 70
         },
         {
           "canale": "Altro",
-          "revenue": 3910.31,
-          "ordini": 29
+          "revenue": 5278.6,
+          "ordini": 38
+        },
+        {
+          "canale": "Meta Ads",
+          "revenue": 4898.83,
+          "ordini": 44
         },
         {
           "canale": "Referral",
-          "revenue": 779.6,
-          "ordini": 5
+          "revenue": 1039.49,
+          "ordini": 7
         },
         {
           "canale": "Google Merchant (organico)",
-          "revenue": 594.9,
-          "ordini": 4
+          "revenue": 747.69,
+          "ordini": 5
+        },
+        {
+          "canale": "Google Organic",
+          "revenue": 199.7,
+          "ordini": 3
         },
         {
           "canale": "Email Marketing",
@@ -2612,93 +2617,93 @@
           "ordini": 2
         },
         {
-          "canale": "Google Organic",
-          "revenue": 119.8,
-          "ordini": 2
+          "canale": "Social Organic",
+          "revenue": 79.9,
+          "ordini": 1
         }
       ],
       "top_prodotti": [
         {
           "prodotto": "Trattamento Magico",
           "linea": "Linea Magico",
-          "qty": 62,
-          "revenue": 4794.0
+          "qty": 85,
+          "revenue": 6631.7
         },
         {
           "prodotto": "Linea Unico: Shampoo, Conditioner, Crema Styling",
           "linea": "Linea Unico",
-          "qty": 25,
-          "revenue": 3369.75
+          "qty": 36,
+          "revenue": 4852.44
         },
         {
           "prodotto": "Linea Magico: Trattamento Magico, Shampoo, Conditioner",
           "linea": "Linea Magico",
-          "qty": 20,
-          "revenue": 2799.9
+          "qty": 30,
+          "revenue": 4446.9
         },
         {
           "prodotto": "Linea Aria: Shampoo, Conditioner, Leave-In Spray",
           "linea": "Linea Aria",
-          "qty": 17,
-          "revenue": 2121.77
-        },
-        {
-          "prodotto": "GIFT 250 - Taglio, Colore di base e Piega",
-          "linea": "Gift Card",
-          "qty": 7,
-          "revenue": 1750.0
+          "qty": 26,
+          "revenue": 3245.06
         },
         {
           "prodotto": "Crema Styling Unico",
           "linea": "Linea Unico",
-          "qty": 31,
-          "revenue": 1550.0
+          "qty": 44,
+          "revenue": 2150.0
+        },
+        {
+          "prodotto": "GIFT 250 - Taglio, Colore di base e Piega",
+          "linea": "Gift Card",
+          "qty": 8,
+          "revenue": 2000.0
         },
         {
           "prodotto": "GIFT 170 - Taglio e Piega",
           "linea": "Gift Card",
-          "qty": 7,
-          "revenue": 1189.93
+          "qty": 11,
+          "revenue": 1869.89
         },
         {
           "prodotto": "GIFT 115 - Trattamento Magico e Piega",
           "linea": "Gift Card",
-          "qty": 6,
-          "revenue": 575.0
+          "qty": 7,
+          "revenue": 690.0
         },
         {
           "prodotto": "Shampoo Volumizzante Aria",
           "linea": "Linea Aria",
-          "qty": 14,
-          "revenue": 518.57
+          "qty": 16,
+          "revenue": 558.46
         },
         {
           "prodotto": "Shampoo Nutriente Unico",
           "linea": "Linea Unico",
-          "qty": 11,
-          "revenue": 438.79
+          "qty": 14,
+          "revenue": 558.46
         }
       ],
       "revenue_per_linea": [
         {
           "linea": "Linea Magico",
-          "revenue": 8222.31
+          "revenue": 11926.5
         },
         {
           "linea": "Linea Unico",
-          "revenue": 5627.94
+          "revenue": 7875.2
         },
         {
           "linea": "Gift Card",
-          "revenue": 3514.93
+          "revenue": 5009.89
         },
         {
           "linea": "Linea Aria",
-          "revenue": 3219.94
+          "revenue": 4463.12
         },
         {
           "linea": "Senza categoria",
-          "revenue": 596.0
+          "revenue": 772.0
         }
       ],
       "meta_ads": {
@@ -2708,11 +2713,11 @@
         "cpa": 0
       },
       "google_ads": {
-        "spesa": 395.79,
-        "click": 1819,
-        "conversioni": 35.91,
-        "roas": 10.33,
-        "cpa": 11.02
+        "spesa": 149.87,
+        "click": 575,
+        "conversioni": 55.83,
+        "roas": 41.51,
+        "cpa": 2.68
       },
       "funnel": null
     }
@@ -2741,38 +2746,38 @@
   "segmenti_clienti": [
     {
       "segmento": "Acquisto singolo attivo",
-      "clienti": 431,
+      "clienti": 412,
       "ltv_medio": 105,
       "freq_media": 1.0
     },
     {
       "segmento": "Clienti a rischio abbandono",
-      "clienti": 340,
-      "ltv_medio": 213,
+      "clienti": 342,
+      "ltv_medio": 212,
       "freq_media": 2.2
     },
     {
       "segmento": "Clienti abituali",
-      "clienti": 762,
-      "ltv_medio": 225,
-      "freq_media": 2.2
+      "clienti": 767,
+      "ltv_medio": 226,
+      "freq_media": 2.3
     },
     {
       "segmento": "Clienti fedeli top",
-      "clienti": 199,
-      "ltv_medio": 501,
+      "clienti": 201,
+      "ltv_medio": 504,
       "freq_media": 5.1
     },
     {
       "segmento": "Clienti inattivi",
-      "clienti": 3847,
+      "clienti": 3887,
       "ltv_medio": 103,
       "freq_media": 1.0
     },
     {
       "segmento": "Nuovi acquirenti",
-      "clienti": 760,
-      "ltv_medio": 97,
+      "clienti": 781,
+      "ltv_medio": 99,
       "freq_media": 1.0
     }
   ],
@@ -2780,17 +2785,17 @@
     "entry_level": [
       {
         "prodotto": "Trattamento Magico",
-        "volte_come_primo_acquisto": 2724,
-        "clienti_con_secondo_ordine": 362,
-        "giorni_medi_al_secondo": 124,
+        "volte_come_primo_acquisto": 2745,
+        "clienti_con_secondo_ordine": 365,
+        "giorni_medi_al_secondo": 123,
         "tasso_conversione_2o_acquisto_pct": 13.3
       },
       {
         "prodotto": "Crema Styling Unico",
-        "volte_come_primo_acquisto": 981,
-        "clienti_con_secondo_ordine": 321,
-        "giorni_medi_al_secondo": 152,
-        "tasso_conversione_2o_acquisto_pct": 32.7
+        "volte_come_primo_acquisto": 986,
+        "clienti_con_secondo_ordine": 323,
+        "giorni_medi_al_secondo": 151,
+        "tasso_conversione_2o_acquisto_pct": 32.8
       },
       {
         "prodotto": "Trattamento Magico e Unico",
@@ -2802,14 +2807,14 @@
       {
         "prodotto": "Conditioner Riparatore Magico",
         "volte_come_primo_acquisto": 277,
-        "clienti_con_secondo_ordine": 86,
-        "giorni_medi_al_secondo": 102,
-        "tasso_conversione_2o_acquisto_pct": 31.0
+        "clienti_con_secondo_ordine": 87,
+        "giorni_medi_al_secondo": 105,
+        "tasso_conversione_2o_acquisto_pct": 31.4
       },
       {
         "prodotto": "Linea Unico: Shampoo, Conditioner, Crema Styling",
-        "volte_come_primo_acquisto": 226,
-        "clienti_con_secondo_ordine": 41,
+        "volte_come_primo_acquisto": 232,
+        "clienti_con_secondo_ordine": 42,
         "giorni_medi_al_secondo": 82,
         "tasso_conversione_2o_acquisto_pct": 18.1
       },
@@ -2822,16 +2827,16 @@
       },
       {
         "prodotto": "Linea Aria: Shampoo, Conditioner, Leave-In Spray",
-        "volte_come_primo_acquisto": 181,
-        "clienti_con_secondo_ordine": 45,
-        "giorni_medi_al_secondo": 101,
-        "tasso_conversione_2o_acquisto_pct": 24.9
+        "volte_come_primo_acquisto": 183,
+        "clienti_con_secondo_ordine": 46,
+        "giorni_medi_al_secondo": 100,
+        "tasso_conversione_2o_acquisto_pct": 25.1
       },
       {
         "prodotto": "Linea Magico: Trattamento Magico, Shampoo, Conditioner",
-        "volte_come_primo_acquisto": 164,
-        "clienti_con_secondo_ordine": 19,
-        "giorni_medi_al_secondo": 51,
+        "volte_come_primo_acquisto": 173,
+        "clienti_con_secondo_ordine": 20,
+        "giorni_medi_al_secondo": 54,
         "tasso_conversione_2o_acquisto_pct": 11.6
       },
       {
@@ -2842,18 +2847,18 @@
         "tasso_conversione_2o_acquisto_pct": 44.8
       },
       {
+        "prodotto": "GIFT 170 - Taglio e Piega",
+        "volte_come_primo_acquisto": 99,
+        "clienti_con_secondo_ordine": 6,
+        "giorni_medi_al_secondo": 94,
+        "tasso_conversione_2o_acquisto_pct": 6.1
+      },
+      {
         "prodotto": "Leave-In Spray Volumizzante Aria",
         "volte_come_primo_acquisto": 98,
         "clienti_con_secondo_ordine": 20,
         "giorni_medi_al_secondo": 88,
         "tasso_conversione_2o_acquisto_pct": 20.4
-      },
-      {
-        "prodotto": "GIFT 170 - Taglio e Piega",
-        "volte_come_primo_acquisto": 95,
-        "clienti_con_secondo_ordine": 6,
-        "giorni_medi_al_secondo": 94,
-        "tasso_conversione_2o_acquisto_pct": 6.3
       },
       {
         "prodotto": "Shampoo Nutriente Magico",
@@ -2878,26 +2883,26 @@
       },
       {
         "prodotto": "GIFT 115 - Trattamento Magico e Piega",
-        "volte_come_primo_acquisto": 61,
+        "volte_come_primo_acquisto": 62,
         "clienti_con_secondo_ordine": 4,
         "giorni_medi_al_secondo": 191,
-        "tasso_conversione_2o_acquisto_pct": 6.6
+        "tasso_conversione_2o_acquisto_pct": 6.5
       }
     ],
     "riacquisto_prodotto": [
       {
         "prodotto": "Crema Styling Unico",
-        "n_clienti_riacquirenti": 278,
-        "giorni_medi_riacquisto": 170,
-        "giorni_mediani_riacquisto": 146,
+        "n_clienti_riacquirenti": 279,
+        "giorni_medi_riacquisto": 169,
+        "giorni_mediani_riacquisto": 145,
         "giorni_min": 2,
         "giorni_max": 531
       },
       {
         "prodotto": "Trattamento Magico",
-        "n_clienti_riacquirenti": 205,
+        "n_clienti_riacquirenti": 206,
         "giorni_medi_riacquisto": 192,
-        "giorni_mediani_riacquisto": 147,
+        "giorni_mediani_riacquisto": 148,
         "giorni_min": 1,
         "giorni_max": 509
       },
@@ -2975,17 +2980,17 @@
       },
       {
         "prodotto": "Linea Aria: Shampoo, Conditioner, Leave-In Spray",
-        "n_clienti_riacquirenti": 11,
-        "giorni_medi_riacquisto": 114,
-        "giorni_mediani_riacquisto": 111,
+        "n_clienti_riacquirenti": 12,
+        "giorni_medi_riacquisto": 109,
+        "giorni_mediani_riacquisto": 100,
         "giorni_min": 30,
         "giorni_max": 226
       },
       {
         "prodotto": "Linea Magico: Trattamento Magico, Shampoo, Conditioner",
-        "n_clienti_riacquirenti": 4,
+        "n_clienti_riacquirenti": 5,
         "giorni_medi_riacquisto": 40,
-        "giorni_mediani_riacquisto": 42,
+        "giorni_mediani_riacquisto": 43,
         "giorni_min": 6,
         "giorni_max": 70
       },
@@ -3050,10 +3055,18 @@
       {
         "combo": "Linea Aria | Linea Magico | Linea Unico | Senza categoria",
         "n_linee": 4,
-        "n_clienti": 6,
-        "revenue_media_cliente": 566.12,
-        "ordini_medi_cliente": 3.7,
-        "revenue_totale": 3396.69
+        "n_clienti": 7,
+        "revenue_media_cliente": 603.35,
+        "ordini_medi_cliente": 3.9,
+        "revenue_totale": 4223.48
+      },
+      {
+        "combo": "Linea Aria | Linea Unico | Promo | Senza categoria",
+        "n_linee": 4,
+        "n_clienti": 2,
+        "revenue_media_cliente": 477.1,
+        "ordini_medi_cliente": 4.0,
+        "revenue_totale": 954.19
       },
       {
         "combo": "Linea Magico | Linea Unico | Promo | Senza categoria",
@@ -3080,20 +3093,12 @@
         "revenue_totale": 563.67
       },
       {
-        "combo": "Linea Aria | Linea Unico | Promo | Senza categoria",
-        "n_linee": 4,
-        "n_clienti": 1,
-        "revenue_media_cliente": 400.1,
-        "ordini_medi_cliente": 3.0,
-        "revenue_totale": 400.1
-      },
-      {
         "combo": "Linea Aria | Linea Magico | Linea Unico",
         "n_linee": 3,
-        "n_clienti": 132,
-        "revenue_media_cliente": 351.37,
+        "n_clienti": 131,
+        "revenue_media_cliente": 350.33,
         "ordini_medi_cliente": 3.0,
-        "revenue_totale": 46380.23
+        "revenue_totale": 45892.93
       },
       {
         "combo": "Linea Magico | Linea Unico | Promo",
@@ -3104,6 +3109,14 @@
         "revenue_totale": 19704.31
       },
       {
+        "combo": "Linea Aria | Linea Magico | Senza categoria",
+        "n_linee": 3,
+        "n_clienti": 17,
+        "revenue_media_cliente": 306.82,
+        "ordini_medi_cliente": 2.3,
+        "revenue_totale": 5215.86
+      },
+      {
         "combo": "Linea Aria | Linea Unico | Promo",
         "n_linee": 3,
         "n_clienti": 16,
@@ -3112,20 +3125,12 @@
         "revenue_totale": 6362.92
       },
       {
-        "combo": "Linea Aria | Linea Magico | Senza categoria",
-        "n_linee": 3,
-        "n_clienti": 11,
-        "revenue_media_cliente": 296.96,
-        "ordini_medi_cliente": 2.1,
-        "revenue_totale": 3266.6
-      },
-      {
         "combo": "Linea Magico | Linea Unico | Senza categoria",
         "n_linee": 3,
-        "n_clienti": 10,
-        "revenue_media_cliente": 348.39,
+        "n_clienti": 16,
+        "revenue_media_cliente": 307.1,
         "ordini_medi_cliente": 1.9,
-        "revenue_totale": 3483.89
+        "revenue_totale": 4913.68
       },
       {
         "combo": "Linea Aria | Linea Magico | Promo",
@@ -3178,44 +3183,44 @@
       {
         "combo": "Linea Magico | Linea Unico",
         "n_linee": 2,
-        "n_clienti": 562,
-        "revenue_media_cliente": 204.56,
+        "n_clienti": 566,
+        "revenue_media_cliente": 204.76,
         "ordini_medi_cliente": 1.8,
-        "revenue_totale": 114961.15
+        "revenue_totale": 115892.85
       },
       {
         "combo": "Linea Aria | Linea Magico",
         "n_linee": 2,
-        "n_clienti": 402,
-        "revenue_media_cliente": 202.86,
+        "n_clienti": 400,
+        "revenue_media_cliente": 201.99,
         "ordini_medi_cliente": 1.8,
-        "revenue_totale": 81548.27
+        "revenue_totale": 80797.01
       }
     ],
     "multilinea_kpi": {
-      "totale_clienti": 6339,
-      "clienti_multilinea": 1572,
-      "pct_multilinea": 24.8
+      "totale_clienti": 6390,
+      "clienti_multilinea": 1602,
+      "pct_multilinea": 25.1
     },
     "canali_totale": [
       {
         "canale": "Altro",
-        "revenue_totale": 23322.92,
-        "ordini_totali": 224.0,
+        "revenue_totale": 24691.21,
+        "ordini_totali": 233.0,
         "spesa_ads_totale": 0.0,
         "roas_totale": null,
-        "tasso_riacquisto_pct": 15.8,
-        "pct_multilinea": 28.1,
+        "tasso_riacquisto_pct": 15.2,
+        "pct_multilinea": 29.7,
         "top3_prodotti": "Trattamento Magico | Crema Styling Unico | Shampoo Nutriente Magico"
       },
       {
         "canale": "Diretto",
-        "revenue_totale": 222292.4,
-        "ordini_totali": 2133.0,
+        "revenue_totale": 224988.03,
+        "ordini_totali": 2155.0,
         "spesa_ads_totale": 0.0,
         "roas_totale": null,
-        "tasso_riacquisto_pct": 16.5,
-        "pct_multilinea": 25.0,
+        "tasso_riacquisto_pct": 16.7,
+        "pct_multilinea": 25.3,
         "top3_prodotti": "Trattamento Magico | Crema Styling Unico | Shampoo Nutriente Magico"
       },
       {
@@ -3230,42 +3235,42 @@
       },
       {
         "canale": "Google Ads",
-        "revenue_totale": 77808.21,
-        "ordini_totali": 791.0,
-        "spesa_ads_totale": 23751.69,
-        "roas_totale": 3.28,
-        "tasso_riacquisto_pct": 10.2,
-        "pct_multilinea": 25.4,
+        "revenue_totale": 81121.71,
+        "ordini_totali": 819.0,
+        "spesa_ads_totale": 20714.51,
+        "roas_totale": 3.92,
+        "tasso_riacquisto_pct": 9.8,
+        "pct_multilinea": 25.9,
         "top3_prodotti": "Trattamento Magico | Crema Styling Unico | Shampoo Volumizzante Aria"
       },
       {
         "canale": "Google Merchant (organico)",
-        "revenue_totale": 27372.83,
-        "ordini_totali": 263.0,
+        "revenue_totale": 27525.62,
+        "ordini_totali": 264.0,
         "spesa_ads_totale": 0.0,
         "roas_totale": null,
-        "tasso_riacquisto_pct": 13.5,
-        "pct_multilinea": 22.2,
+        "tasso_riacquisto_pct": 13.4,
+        "pct_multilinea": 23.3,
         "top3_prodotti": "Trattamento Magico | Crema Styling Unico | Shampoo Nutriente Magico"
       },
       {
         "canale": "Google Organic",
-        "revenue_totale": 182456.47,
-        "ordini_totali": 1754.0,
+        "revenue_totale": 182536.37,
+        "ordini_totali": 1755.0,
         "spesa_ads_totale": 0.0,
         "roas_totale": null,
-        "tasso_riacquisto_pct": 28.4,
-        "pct_multilinea": 26.4,
+        "tasso_riacquisto_pct": 28.5,
+        "pct_multilinea": 26.5,
         "top3_prodotti": "Crema Styling Unico | Trattamento Magico | Trattamento Magico e Unico"
       },
       {
         "canale": "Meta Ads",
-        "revenue_totale": 192481.34,
-        "ordini_totali": 1996.0,
+        "revenue_totale": 193464.8,
+        "ordini_totali": 2005.0,
         "spesa_ads_totale": 32871.25,
-        "roas_totale": 5.86,
+        "roas_totale": 5.89,
         "tasso_riacquisto_pct": 19.7,
-        "pct_multilinea": 23.3,
+        "pct_multilinea": 23.6,
         "top3_prodotti": "Trattamento Magico | Crema Styling Unico | Trattamento Magico e Unico"
       },
       {
@@ -3280,22 +3285,22 @@
       },
       {
         "canale": "Referral",
-        "revenue_totale": 15496.06,
-        "ordini_totali": 151.0,
+        "revenue_totale": 15755.95,
+        "ordini_totali": 153.0,
         "spesa_ads_totale": 0.0,
         "roas_totale": null,
-        "tasso_riacquisto_pct": 29.0,
-        "pct_multilinea": 23.4,
+        "tasso_riacquisto_pct": 28.4,
+        "pct_multilinea": 22.9,
         "top3_prodotti": "Trattamento Magico | Crema Styling Unico | Trattamento Magico e Unico"
       },
       {
         "canale": "Social Organic",
-        "revenue_totale": 81126.53,
-        "ordini_totali": 823.0,
+        "revenue_totale": 81206.43,
+        "ordini_totali": 824.0,
         "spesa_ads_totale": 0.0,
         "roas_totale": null,
-        "tasso_riacquisto_pct": 21.1,
-        "pct_multilinea": 21.6,
+        "tasso_riacquisto_pct": 21.3,
+        "pct_multilinea": 21.7,
         "top3_prodotti": "Trattamento Magico | Crema Styling Unico | Shampoo Nutriente Unico"
       }
     ],
@@ -4368,8 +4373,8 @@
         "revenue": 5751.92,
         "ordini": 59.0,
         "aov": 97.49,
-        "spesa_ads": 3085.44,
-        "roas": 1.86
+        "spesa_ads": 2962.97,
+        "roas": 1.94
       },
       {
         "mese": "2026-10",
@@ -4449,8 +4454,8 @@
         "revenue": 30710.42,
         "ordini": 325.0,
         "aov": 94.49,
-        "spesa_ads": 5119.91,
-        "roas": 6.0
+        "spesa_ads": 2451.12,
+        "roas": 12.53
       },
       {
         "mese": "2026-11",
@@ -4500,18 +4505,18 @@
       {
         "mese": "2026-12",
         "canale": "Altro",
-        "revenue": 3910.31,
-        "ordini": 29.0,
-        "aov": 134.84,
+        "revenue": 5278.6,
+        "ordini": 38.0,
+        "aov": 138.91,
         "spesa_ads": 0.0,
         "roas": ""
       },
       {
         "mese": "2026-12",
         "canale": "Diretto",
-        "revenue": 5717.0,
-        "ordini": 48.0,
-        "aov": 119.1,
+        "revenue": 8412.63,
+        "ordini": 70.0,
+        "aov": 120.18,
         "spesa_ads": 0.0,
         "roas": ""
       },
@@ -4527,45 +4532,54 @@
       {
         "mese": "2026-12",
         "canale": "Google Ads",
-        "revenue": 6720.08,
-        "ordini": 62.0,
-        "aov": 108.39,
-        "spesa_ads": 395.79,
-        "roas": 16.98
+        "revenue": 10033.58,
+        "ordini": 90.0,
+        "aov": 111.48,
+        "spesa_ads": 149.87,
+        "roas": 66.95
       },
       {
         "mese": "2026-12",
         "canale": "Google Merchant (organico)",
-        "revenue": 594.9,
-        "ordini": 4.0,
-        "aov": 148.72,
+        "revenue": 747.69,
+        "ordini": 5.0,
+        "aov": 149.54,
         "spesa_ads": 0.0,
         "roas": ""
       },
       {
         "mese": "2026-12",
         "canale": "Google Organic",
-        "revenue": 119.8,
-        "ordini": 2.0,
-        "aov": 59.9,
+        "revenue": 199.7,
+        "ordini": 3.0,
+        "aov": 66.57,
         "spesa_ads": 0.0,
         "roas": ""
       },
       {
         "mese": "2026-12",
         "canale": "Meta Ads",
-        "revenue": 3915.37,
-        "ordini": 35.0,
-        "aov": 111.87,
+        "revenue": 4898.83,
+        "ordini": 44.0,
+        "aov": 111.34,
         "spesa_ads": 0.0,
         "roas": ""
       },
       {
         "mese": "2026-12",
         "canale": "Referral",
-        "revenue": 779.6,
-        "ordini": 5.0,
-        "aov": 155.92,
+        "revenue": 1039.49,
+        "ordini": 7.0,
+        "aov": 148.5,
+        "spesa_ads": 0.0,
+        "roas": ""
+      },
+      {
+        "mese": "2026-12",
+        "canale": "Social Organic",
+        "revenue": 79.9,
+        "ordini": 1.0,
+        "aov": 79.9,
         "spesa_ads": 0.0,
         "roas": ""
       }
